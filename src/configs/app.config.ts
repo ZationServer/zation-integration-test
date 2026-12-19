@@ -34,6 +34,7 @@ import "../api/receivers/dropConnection";
 import "../api/databoxes/userProfile";
 import "../api/databoxes/products";
 import "../api/databoxes/counter";
+import "../api/databoxes/slowConnect";
 import "../api/controllers/streams/uploadStream";
 import "../api/controllers/streams/downloadStream";
 
