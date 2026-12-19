@@ -42,5 +42,8 @@
     "zation-broker": "8.0.0-beta.5",
     "zation-server-v0": "npm:zation-server@3.0.0-beta.2",
     "zation-client-v0": "npm:zation-client@3.0.0-beta.1"
+  },
+  "overrides": {
+    "zation-client": "3.0.0-beta.8"
   }
 }
